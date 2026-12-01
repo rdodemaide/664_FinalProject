@@ -9,7 +9,7 @@ Workflow: I have used BeautifulSoup4 to scrape data from Icy Veins, beginning wi
 Further Uses: One of the limitations I have encountered is that the individual build sites are dynamic rather than static, so not all of the information I was hoping to retrieve was ultimately included in this project.  I would like to expand it in the future to include that dynamic information (in particular to retrieve all paragon glyph assignments rather than just those mentioned in text) so the analysis can include this important information.  I would also like to repeat this analysis over multiple seasons to look for trends over time as the game evolves and introduces new mechanics.
 
 Files List: 
--BuildGuides.ipynb: my python notebook for scraping the data and analyzing it
--BuildDataClean.csv: my data after being cleaned in OpenRefine
--Images file: Image of a previous build of mine, plus images of my graphs from analysis
--README.md: Abstract of this project
+BuildGuides.ipynb: my python notebook for scraping the data and analyzing it; 
+BuildDataClean.csv: my data after being cleaned in OpenRefine; 
+Images file: Image of a previous build of mine, plus images of my graphs from analysis; 
+README.md: Abstract of this project
