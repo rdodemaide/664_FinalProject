@@ -1,3 +1,5 @@
 theme: jekyll-theme-hacker
 title: Home page for my 664 project!
 description: Here’s some information about my 664 project
+plugins:
+- jekyll-remote-theme
