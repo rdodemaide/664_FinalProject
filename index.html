@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: "en-US" }}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" type="text/css" href="FinalStyleSheet.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+  <title>Diablo IV Build Guides</title>
+</head>
+
+<body>
+  <div class="hero-image">
+    <img src="Images/BannerCharacters.webp" alt="Five Diablo IV builds I have recently played: a Paladin, a Sorcerer, a Druid, and two Necromancers" width=960px>
+  </div>
+  <header>
+    <div class="navigationbar">
+      <a href="index.html">Home</a>
+      <a href="code.html">Code</a>
+      <a href="analysis.html">Analysis</a>
+    </div>
+  </header>
+  <div class="content-text">
+  <h1>Diablo IV Build Guides</h1>
+  <h2>Project Description:</h2>
+  <p>For this project, I am scraping the <a href="https://www.icy-veins.com/d4/guides/endgame-tier-list/" target="_blank">Icy Veins Diablo IV end game, tier ranked build guide website</a> and the pages of the individual build guides linked within it.  
+    I am scraping these pages to build a dataset of end game build guides, including each build’s: name, class, tier ranking, skill assignments, mythic gear needed, paragon glyphs (if available), and URL.  
+    I am then using and analyzing this information to compare different builds and determine how similar different builds are, and if certain classes have more overlap between builds than others.</p>
+  <h2>Rationale Statement:</h2>
+  <p>Diablo IV builds are very complex, and without a build guide it takes many hours of work to determine the best combinations of gear, skills, and other items.  
+    As a seasonal player, I need a new build every ~90 days, so I prefer to use a build guide rather than figuring all of this out from scratch each season.  
+    Build guide websites don't provide ways to compare guides to each other, however, so I would like to create a way to more easily compare builds.</p>
+  <p>I also sometimes decide during the season that I’m not enjoying the build I’m using and want to switch to a new one, so having the information easily laid out to know what builds are similar enough to easily switch between rather than starting everything from scratch again would be extremely helpful.</p>
+  <h2>Workflow:</h2>
+  <p>I have used BeautifulSoup4 to scrape data from Icy Veins, beginning with the main page listing all build guides.</p>
+  <p>From this page, I searched by html attributes to retrieve the URL for each individual build, along with each build’s Tier ranking, class, and build name.</p>
+  <p>Then, using the URLs retrieved, I created empty lists and searched each individual build page to retrieve the 6 associated skills by searching by class, as well as any mythic gear needed and paragon glyphs to assign by searching each page for the associated attributes for each within text.</p>
+  <p>For skills, mythic gear, and glyphs I joined the retrieved data into strings so that the data would be compatible with creating a dataframe in Pandas.</p>
+  <p>I have next exported the dataframe created by Pandas into a csv, to be cleaned up in OpenRefine (removing a build that is still listed on the main page but no longer exists, removing duplicated retrievals of the same mythic gear within a build, etc).</p>
+  <p>I next use Plotly horizontal bar charts, histograms, and scatter plots, as well as Pandas horizontal bar charts to analyze tier rankings, skill assignments and popularity for each build class, mythic gear popularity by build class, and paragon glyph popularity by build class.</p>
+  <h2>Further Uses:</h2>
+  <p>One of the limitations I have encountered is that the individual build sites are dynamic rather than static, so not all of the information I was hoping to retrieve was ultimately included in this project.  
+    I would like to expand it in the future to include that dynamic information (in particular to retrieve all paragon glyph assignments rather than just those mentioned in text) so the analysis can include this important information.  
+    I would also like to repeat this analysis over multiple seasons to look for trends over time as the game evolves and introduces new mechanics.</p>
+  <h2>Files List:</h2>
+  <li>
+    BuildGuides.ipynb: my python notebook for scraping the data and analyzing it
+  </li>
+  <li>
+    BuildDataClean.csv: my data after being cleaned in OpenRefine
+  </li>
+  <li>
+    Images file: images of a previous builds of mine, plus images of my code and graphs from analysis
+  </li>
+  <li>
+    README.md: the abstract of this project
+  </li>
+  <p>To visit the GitHub Repo which contains all files related to this project and website, please <a href="https://github.com/rdodemaide/664_FinalProject" target="_blank">click here</a></p>
+</div>
+  <footer>Ro Dodemaide, 2026</footer>
+  
+</body>
+</html>

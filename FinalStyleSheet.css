@@ -1,0 +1,51 @@
+body {
+    background-color: black;
+    color: chartreuse;
+    font-family: 'Source Code Pro';
+    margin: 0;
+    padding: 0 16px;
+}
+.hero-image {
+  max-width: 1600px;
+  margin: 0 auto;
+}
+.hero-image img {
+  display: block;
+  width: 100%;
+}
+.navigationbar {
+    background-color: #48484b;
+    padding: 10px;
+    border-top: 2px solid black;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    gap: 10px;
+}
+h1 {
+    text-align: center;
+}
+footer {
+    text-align: center;
+}
+h2 {
+    text-align: center;
+}
+a {
+    color: chartreuse;
+}
+
+.content-text {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.content-image {
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.content-image img {
+  display: block;
+  width: 100%;
+}
