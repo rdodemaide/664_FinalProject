@@ -27,6 +27,13 @@ h1 {
 }
 footer {
     text-align: center;
+    background-color: #48484b;
+    padding: 10px;
+    border-top: 2px solid black;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    gap: 10px;
 }
 h2 {
     text-align: center;
