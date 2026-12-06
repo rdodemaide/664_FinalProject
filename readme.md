@@ -11,5 +11,6 @@ Further Uses: One of the limitations I have encountered is that the individual b
 Files List: 
 BuildGuides.ipynb: my python notebook for scraping the data and analyzing it; 
 BuildDataClean.csv: my data after being cleaned in OpenRefine; 
-Images file: Image of a previous build of mine, plus images of my graphs from analysis; 
-README.md: Abstract of this project
+readme.md: Abstract of this project;
+Images file: Image banners of previous builds of mine, plus images of my code and my graphs from analysis; 
+The html & css sheets associated with the static site for this project
